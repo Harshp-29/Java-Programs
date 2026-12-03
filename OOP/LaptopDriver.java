@@ -17,19 +17,20 @@ class LaptopDriver
         System.out.println("Ram : "+l1.ram);
         System.out.println("Rom : "+l1.rom);
 
+        System.out.println("-----------------------");
         Laptop l2 = new Laptop();
 
-        l2.brand = "HP";
-        l2.price = 99999.00;
-        l2.model = "Victus";
-        l2.ram = 16;
-        l2.rom = 512;
+        l2.brand = "Apple";
+        l2.price = 109990.00;
+        l2.model = "Mac Air M2 pro";
+        l2.ram = 32;
+        l2.rom = 1024;
 
         System.out.println(l2);
         System.out.println("Brand : "+l2.brand);
         System.out.println("Price : "+l2.price);
         System.out.println("Model : "+l2.model); 
         System.out.println("Ram : "+l2.ram);
-        System.out.println("Rom : "+l1.rom);
+        System.out.println("Rom : "+l2.rom);
     }
 }
